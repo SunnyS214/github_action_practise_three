@@ -1,0 +1,20 @@
+name: js code tet pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  test:
+   name: test chalao
+   runs-on: ubuntu-latest
+
+   steps:
+      - name: code lao
+        uses: actions/checkout@v3
+      - name: node setup karo
+        uses: actions/setup-node@v3
+        with:
+           node-version: "18"
+      - name: Test chalao
+        run: node test
